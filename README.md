@@ -2,7 +2,7 @@
 
 A real-time industrial telemetry dashboard built to monitor motor health, track multi-axis vibration metrics, and forecast equipment degradation. 
 
-🔗 **Live Demo:** [[View Deployed Frontend on Vercel](YOUR_VERCEL_LINK_HERE)](https://frontend-orcin-beta-75.vercel.app/)
+🔗 **Live Demo:** [[View Deployed Frontend on Vercel](https://frontend-orcin-beta-75.vercel.app/)
 
 > 💡 **Project Architecture Strategy:** Developed using a **Frontend-First approach**. The UI dashboard, authentication flows, and state management are fully completed and deployed. The system currently utilizes optimized mock data models to simulate live sensor telemetry while the Node.js backend and ESP8266 hardware integration are in active development.
 
