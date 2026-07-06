@@ -1,33 +1,30 @@
-# Industrial Motor Vibration Monitoring System 🚀 [In Progress]
+# IoT Industrial Motor Vibration Monitor 🚀
 
-A real-time IoT and full-stack solution designed to monitor industrial motor health, track multi-axis vibration metrics, and predict potential equipment failures before they occur. 
+A real-time industrial telemetry dashboard built to monitor motor health, track multi-axis vibration metrics, and forecast equipment degradation. 
 
-> ⚠️ **Project Status:** Active Development. Core data pipelines and backend architecture are fully functional; frontend visualization and predictive analytics modules are currently being integrated.
+🔗 **Live Demo:** [View Deployed Frontend on Vercel](YOUR_VERCEL_LINK_HERE)
+
+> 💡 **Project Architecture Strategy:** Developed using a **Frontend-First approach**. The UI dashboard, authentication flows, and state management are fully completed and deployed. The system currently utilizes optimized mock data models to simulate live sensor telemetry while the Node.js backend and ESP8266 hardware integration are in active development.
 
 ---
 
 ## 🛠️ Tech Stack & Architecture
-- **IoT & Hardware:** NodeMCU ESP8266, MPU6050 Accelerometer/Gyroscope
-- **Backend:** Node.js, Express.js
-- **Database:** MongoDB (Time-Series collections optimized for high-frequency sensor logs)
-- **Real-Time Data:** WebSockets (Socket.io) for live telemetry streaming
+- **Frontend:** React.js, Context API / Redux, [Mention your CSS framework, e.g., Tailwind or Bootstrap]
+- **Deployment:** Vercel (CI/CD pipeline integrated)
+- **Planned Backend:** Node.js, Express.js, WebSockets (Socket.io)
+- **Planned Database & Hardware:** MongoDB (Time-Series collections), NodeMCU ESP8266, MPU6050 Accelerometer
 
 ---
 
-## ✨ Features Implemented So Far
-- [x] **Firmware & Data Ingestion:** Configured NodeMCU to sample 3-axis accelerometer data from the MPU6050 sensor via I2C protocol.
-- [x] **Real-Time Pipeline:** Established a low-latency WebSockets connection to stream raw vibration arrays ($A_x, A_y, A_z$) to the Node.js backend.
-- [x] **Database Optimization:** Structured MongoDB schemas specifically for time-series data to efficiently index and store rapid sensor payloads without performance degradation.
-- [x] **RESTful API Endpoints:** Developed robust backend routes for system health status, historical log retrieval, and threshold alerts.
+## ✨ Features Implemented (Live on Vercel)
+- [x] **Interactive Telemetry Dashboard:** Designed comprehensive UI grids showcasing real-time line charts for 3-axis velocity data ($A_x, A_y, A_z$) and motor temperature logs.
+- [x] **Authentication Gateway:** Fully built and validated Login/Signup routes with protected dashboard access.
+- [x] **Responsive Landing Page:** Created a clean, industrial-focused product landing page highlighting system capabilities.
+- [x] **Production Deployment:** Configured automated build pipelines for seamless hosting on Vercel.
 
 ---
 
-## 🚧 Current Phase & Next Steps
-- [ ] **MERN Dashboard Integration:** Building the React.js dashboard to display live line graphs of vibration frequencies using Chart.js/Recharts.
-- [ ] **Anomaly Detection Thresholds:** Implementing backend logic to calculate Root Mean Square (RMS) acceleration values and trigger immediate alerts if vibration crosses safe operating limits.
-- [ ] **Analytics Overview:** Creating an administrative panel to track historical degradation trends across multiple registered motors.
-
----
-
-## 🚀 How to Run the Backend Local Environment
-*(Provide 2-3 quick lines on cloning the repo, running npm install, and spinning up the server).*
+## 🚧 Upcoming Integration Pipeline
+- [ ] **Node.js Rest API & WebSockets:** Replacing the temporary frontend mock states with active Socket.io listeners hooked to an Express backend.
+- [ ] **Hardware Ingestion Layer:** Flashing the ESP8266 microcontroller to broadcast MPU6050 sensor arrays over WebSockets to the server.
+- [ ] **Automated Alert System:** Integrating thresholds to instantly flag abnormal root-mean-square (RMS) vibration values.
